@@ -1,4 +1,4 @@
-//Indikator bahwa file JS berhasil dimjuat
+//Indikator bahwa file JS berhasil dimuat
 console.log("JavaScript Poliban Digicraft Studio siap digunakan.");
 
 /*A. LOGIKA UNTUK HALAMAN PRODUK (produk.html) */
@@ -57,19 +57,19 @@ function tambahInputLink() {
 
     //3. Masukkan template HTML untuk inputan baru beserta tombol hapus
     divBaru.innerHTML =`
-    <input type="url" name="refernsi_link[]" placeholder="https://comtoh-website-acuan-S{jumlahLink}.com" class="input-dynamic">
-    <button type="button" class="btn-hapus" onclick="hapusInpuLink('S{divBaru.id} ') ">Hapus</button>
+    <input type="url" name="referensi_link[]" placeholder="https://comtoh-website-acuan-${jumlahLink}.com" class="input-dynamic">
+    <button type="button" class="btn-hapus" onclick="hapusInputLink('${divBaru.id}') ">Hapus</button>
     `;
 
     //4. Sisipkan elemen baru ke dalam container DOM
     container.appendChild(divBaru);
 
-    console.log("input link refernsi ke-" + jumlahLink + "berhasil ditambahkan.");
+    console.log("input link referensi ke-" + jumlahLink + "berhasil ditambahkan.");
 
 }
 
 // Fungsi Menghapus Baris Inputan Tertentu 
-function hapusInpuLink(rowId) {
+function hapusInputLink(rowId) {
     let barisTarget = document.getElementById(rowId);
     if (barisTarget) {
         barisTarget.remove();
